@@ -1,4 +1,5 @@
 Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/5
+
 Danh sách các giải pháp đã phân tích: Dựa vào bảng xếp hạng của App Store, chúng em đã thực hiện nghiên cứu và phân tích 3 ứng dụng hỗ trợ lên kế hoạch du lịch dưới đây
 * TripIt 
 * Funliday
