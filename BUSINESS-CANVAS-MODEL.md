@@ -1,4 +1,5 @@
 # BUSINESS CANVAS MODEL
+Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/1
 <table style="width:100%; border-collapse:collapse; text-align:left;">
   <!-- IDEA -->
   <tr>
