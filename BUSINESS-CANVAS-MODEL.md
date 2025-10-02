@@ -31,10 +31,10 @@
        Người trẻ (18-30 tuổi) có mong muốn đi du lịch tự túc nhưng không biết lên kế hoạch hợp lí
     </td>
     <td>
-      - Tỉ lệ giữ chân khách hàng sau 1 năm (retention rate): <b>50%</b><br>
-      - Thời gian trung bình trong một phiên sử dụng (session length): <b>20–30 phút</b><br>
+      - Khoảng thời gian trung bình trong một phiên sử dụng (session length): <b>20–30 phút</b><br>
       - Tỉ lệ hoàn tất lịch trình (chức năng tạo tour): <b>>90%</b><br>
-      - Tỉ lệ lỗi trong quá trình tạo tour: <b>≤5%</b>
+      - Tỉ lệ lỗi trong suốt quá trình tạo tour: <b>≤5%</b><br>
+      - Mức độ hài lòng với các review <b>> 80%</b><br>
     </td>
   </tr>
 
