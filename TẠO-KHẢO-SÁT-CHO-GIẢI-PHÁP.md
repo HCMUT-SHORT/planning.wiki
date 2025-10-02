@@ -1,5 +1,6 @@
 Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/3
 ## Mục đích:
+- Thống kê được tỉ lệ người dùng chọn đi du lịch tự túc so với chọn đi du lịch theo tour
 - Hiểu được nhu cầu của người dùng về việc lên kế hoạch du lịch khi đi du lịch tự túc
 - Biết được những khó khăn, hạn chế mà người dùng gặp phải khi lên kế hoạch du lịch tự túc
 ## Mục tiêu:
