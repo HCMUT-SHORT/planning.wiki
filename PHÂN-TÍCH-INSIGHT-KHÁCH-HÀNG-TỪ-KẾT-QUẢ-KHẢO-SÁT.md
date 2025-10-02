@@ -40,8 +40,8 @@ Kết quả khảo sát cho thấy hơn 93% người tham gia có nhu cầu đi 
 
    Thông tin du lịch hiện nay nằm rải rác ở nhiều nguồn khác nhau như mạng xã hội, Google, hay các ứng dụng du lịch (Booking, Agoda, Traveloka,…). Việc phải tổng hợp từ nhiều kênh khiến quá trình lên kế hoạch du lịch trở nên phức tạp, tốn nhiều thời gian.
 
-=> Ba nỗi đau lớn nhất của người dùng là:
-Review không đáng tin cậy → Khó lên lịch trình hợp lý → Quản lý chi phí bất tiện.
+=> Bốn nỗi đau lớn nhất của người dùng là:
+Review không đáng tin cậy → Khó lên lịch trình hợp lý → Quản lý chi phí bất tiện → Thông tin phân tán, rời rạc.
 
 ### MVP
 Để giải quyết các vấn đề trên và bám sát insight cũng như khả năng chi trả của người dùng, nhóm tập trung phát triển 3 tính năng cốt lõi:
