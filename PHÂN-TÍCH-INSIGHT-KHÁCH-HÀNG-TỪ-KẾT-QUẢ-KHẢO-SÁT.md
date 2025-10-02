@@ -19,19 +19,19 @@ Khi lên kế hoạch du lịch tự túc, đa phần người dùng đang sử 
 
 ## Kết luận về insight người dùng
 ### Pain points cốt lõi
-Kết quả khảo sát cho thấy hơn 93% người tham gia có nhu cầu đi du lịch tự túc hoặc kết hợp giữa tự túc và theo tour, trong đó trên 80% thuộc nhóm tuổi 18–30. Đây là nhóm người dùng năng động, yêu thích trải nghiệm và có xu hướng tự lên kế hoạch du lịch. Tuy nhiên, họ vẫn gặp nhiều khó khăn trong quá trình chuẩn bị và quản lý chuyến đi.
+Kết quả khảo sát cho thấy hơn 93% người tham gia có nhu cầu đi du lịch tự túc hoặc kết hợp giữa tự túc và theo tour, trong đó trên 80% thuộc nhóm tuổi từ 18–30. Đây là nhóm người dùng có xu hướng thích đi du lịch tự túc nhưng lại gặp nhiều khó khăn trong quá trình lên kế hoạch và sắp xếp chuyến đi.
 
 1. Review không đáng tin cậy
-Người dùng gặp khó khăn khi đánh giá độ tin cậy của các review. Nhiều đánh giá bị ảnh hưởng bởi quảng cáo, sai lệch hoặc thiếu khách quan, khiến việc lựa chọn điểm đến và dịch vụ trở nên khó khăn.
+Người dùng gặp khó khăn khi đánh giá độ tin cậy của các review. Nhiều review bị ảnh hưởng bởi quảng cáo, thiếu khách quan, khiến việc lựa chọn điểm đến và dịch vụ trở nên khó khăn.
 
 2. Khó lên lịch trình hợp lý
-Việc xây dựng một lịch trình tối ưu về thời gian, địa điểm và chi phí di chuyển đòi hỏi phải cân đối nhiều yếu tố. Phần lớn người dùng phải tự tìm kiếm và sắp xếp thủ công, dễ dẫn đến lịch trình thiếu hợp lý hoặc trùng lặp điểm đến.
+Việc xây dựng một lịch trình tối ưu về mặt thời gian, địa điểm và chi phí di chuyển đòi hỏi phải cân đối nhiều yếu tố. Phần lớn người dùng phải tự tìm kiếm và sắp xếp thủ công, dễ dẫn đến lịch trình thiếu hợp lý hoặc trùng lặp điểm đến.
 
 3. Quản lý chi phí bất tiện
-Người dùng thường chỉ ước lượng chi phí, không thể kiểm soát hoặc cập nhật theo thời gian thực. Hiện chưa có công cụ nào đủ mạnh và toàn diện để hỗ trợ việc này, buộc họ phải kết hợp nhiều công cụ rời rạc, gây mất thời gian và thiếu đồng bộ.
+Người dùng thường chỉ ước lượng chi phí, không thể kiểm soát hoặc cập nhật theo thực tế. Hiện chưa có công cụ nào đủ mạnh và toàn diện để hỗ trợ việc này, buộc họ phải kết hợp nhiều công cụ rời rạc, thủ công dẫn đến tính toán sai, lãng phí tiền bạc và thời gian.
 
 4. Thông tin phân tán, rời rạc
-Thông tin du lịch hiện nay nằm rải rác ở nhiều nguồn khác nhau như mạng xã hội, Google, hay các ứng dụng du lịch (Booking, Agoda, Traveloka,…). Việc phải tổng hợp từ nhiều kênh khiến quá trình lên kế hoạch trở nên phức tạp.
+Thông tin du lịch hiện nay nằm rải rác ở nhiều nguồn khác nhau như mạng xã hội, Google, hay các ứng dụng du lịch (Booking, Agoda, Traveloka,…). Việc phải tổng hợp từ nhiều kênh khiến quá trình lên kế hoạch du lịch trở nên phức tạp, tốn nhiều thời gian.
 
 => Ba nỗi đau lớn nhất của người dùng là:
 Review không đáng tin cậy → Khó lên lịch trình hợp lý → Quản lý chi phí bất tiện.
@@ -40,4 +40,4 @@ Review không đáng tin cậy → Khó lên lịch trình hợp lý → Quản 
 Để giải quyết các vấn đề trên và bám sát insight cũng như khả năng chi trả của người dùng, nhóm tập trung phát triển 3 tính năng cốt lõi:
 * AI tạo lịch trình và gợi ý địa điểm du lịch – hỗ trợ người dùng tự động lên kế hoạch tối ưu, cá nhân hóa theo sở thích và thời gian.
 * Tích hợp hệ thống review đáng tin cậy – giúp người dùng dễ dàng đánh giá, so sánh và chọn điểm đến phù hợp.
-* Quản lý chi phí trong hành trình – theo dõi và cập nhật chi tiêu theo thời gian thực, giúp người dùng kiểm soát ngân sách hiệu quả.
+* Quản lý chi phí trong chuyển đi – theo dõi và cập nhật chi tiêu theo thời gian thực, giúp người dùng kiểm soát ngân sách hiệu quả.
