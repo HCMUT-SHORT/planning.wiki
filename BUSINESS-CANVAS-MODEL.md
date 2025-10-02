@@ -1,4 +1,4 @@
-Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/1
+``Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/1
 <table style="width:100%; border-collapse:collapse; text-align:left;">
   <!-- IDEA -->
   <tr>
@@ -8,8 +8,8 @@ Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/1
     <th style="width:33.3%; text-align:center; background-color:#dbe5f1;">Value</th>
   </tr>
   <tr>
-    <td>Người dùng muốn đi du lịch tự túc có kế hoạch nhưng khó lên lịch trình hợp lí và tốn nhiều thời gian</td>
-    <td>Ứng dụng cung cấp cho người dùng công cụ cá nhân hóa lịch trình</td>
+    <td>Người dùng có nhu cầu đi du lịch tự túc nhưng gặp khó khăn trong việc lên kế hoạch, sắp xếp lịch trình và quản lý chi phí</td>
+    <td>Ứng dụng cung cấp giải pháp giúp người dùng lên kế hoạch du lịch được cá nhân hoá, quản lý chi phí và tham khảo review</td>
     <td>Giúp người dùng tiết kiệm thời gian tạo lịch trình du lịch, tham khảo các địa điểm tham quan</td>
   </tr>
 
