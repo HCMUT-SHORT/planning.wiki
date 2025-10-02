@@ -28,8 +28,7 @@
       - Tích hợp google review
     </td>
     <td>
-      - Người trẻ (18–30 tuổi)<br>
-      - Người muốn đi du lịch nhưng không biết lên kế hoạch hợp lí.
+       Người trẻ (18-30 tuổi) có mong muốn đi du lịch tự túc nhưng không biết lên kế hoạch hợp lí
     </td>
     <td>
       - Tỉ lệ giữ chân khách hàng sau 1 năm (retention rate): <b>50%</b><br>
