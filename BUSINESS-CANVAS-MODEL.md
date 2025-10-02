@@ -23,8 +23,9 @@
   <tr>
     <td>
       - Thông tin về lịch trình được tổng hợp trên một ứng dụng.<br>
-      - Đề xuất địa điểm theo sở thích, mong muốn của người dùng.<br>
-      - Lên lịch trình nhanh chóng, đơn giản.
+      - Đề xuất địa điểm cá nhân hoá theo sở thích, mong muốn của người dùng.<br>
+      - Hỗ trợ quản lý chi phí tự động. <br>
+      - Tích hợp google review
     </td>
     <td>
       - Người trẻ (18–30 tuổi)<br>
