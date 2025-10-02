@@ -40,4 +40,4 @@ Review không đáng tin cậy → Khó lên lịch trình hợp lý → Quản 
 Để giải quyết các vấn đề trên và bám sát insight cũng như khả năng chi trả của người dùng, nhóm tập trung phát triển 3 tính năng cốt lõi:
 * AI tạo lịch trình và gợi ý địa điểm du lịch – hỗ trợ người dùng tự động lên kế hoạch tối ưu, cá nhân hóa theo sở thích và thời gian.
 * Tích hợp hệ thống review đáng tin cậy – giúp người dùng dễ dàng đánh giá, so sánh và chọn điểm đến phù hợp.
-* Quản lý chi phí trong chuyển đi – theo dõi và cập nhật chi tiêu theo thời gian thực, giúp người dùng kiểm soát ngân sách hiệu quả.
+* Quản lý chi phí trong chuyến đi – theo dõi và cập nhật chi tiêu theo thời gian thực, giúp người dùng kiểm soát ngân sách hiệu quả.
