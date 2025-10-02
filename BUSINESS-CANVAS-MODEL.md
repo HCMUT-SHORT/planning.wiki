@@ -52,7 +52,8 @@
     </td>
     <td>
       - Chi phí vận hành hệ thống<br>
-      - Chi phí hạ tầng
+      - Chi phí hạ tầng <br>
+      - Chi phí quảng cáo trên các nền tảng mạng xã hội
     </td>
     <td>Giá bán sản phẩm công nghệ</td>
   </tr>
