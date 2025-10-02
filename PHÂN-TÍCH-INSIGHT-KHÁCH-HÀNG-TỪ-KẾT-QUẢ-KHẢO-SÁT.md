@@ -3,12 +3,15 @@ Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/4
 - Khi khảo sát đạt được mục tiêu ban đầu đề ra (~ 70 - 80 người thực hiện khảo sát).
 ## Trình bày dữ liệu
 Hơn 93% người tham gia khảo sát cho biết họ có nhu cầu đi du lịch tự túc, hoặc kết hợp giữa du lịch tự túc và du lịch theo tour
+
 <img width="505" height="222" alt="Screenshot 2025-10-02 at 10 49 27" src="https://github.com/user-attachments/assets/d1ac8f70-d550-4219-9683-804c58d5ad2b" />
 
 Trong đó, hơn 80% những người có nhu cầu du lịch tự túc hoặc kết hợp tự túc – theo tour nằm trong độ tuổi từ 18 đến 30
+
 <img width="513" height="263" alt="Screenshot 2025-10-02 at 10 52 22" src="https://github.com/user-attachments/assets/9be97880-9562-4d32-ae66-1177c5465dc8" />
 
 Đa phần người dùng tìm kiếm thông tin du lịch thông qua các kênh phổ biến như mạng xã hội, Google, và các ứng dụng du lịch (Booking.com, Agoda, Traveloka,…)
+
 <img width="552" height="248" alt="Screenshot 2025-10-02 at 10 55 16" src="https://github.com/user-attachments/assets/f63482b3-663d-410b-815e-132c628dc9e0" />
 
 3 vấn đề lớn nhất người dùng gặp phải là review không đáng tin cậy, quản lý chi phí và lên lịch trình
