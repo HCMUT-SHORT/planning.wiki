@@ -41,7 +41,7 @@ Danh sách các ứng dụng nhóm đã trải nghiệm:
 - Tripadvisor
 - TripGuide
 
-Xem chi tiết đánh giá các ứng dụng: [tại đây](https://docs.google.com/spreadsheets/d/1axp8W_q92010T7glxN5SoH-4dmcD31fFCNjfIqE1u3E/edit?gid=2017049142#gid=2017049142)
+Xem chi tiết đánh giá các ứng dụng: [tại đây](https://docs.google.com/spreadsheets/d/1axp8W_q92010T7glxN5SoH-4dmcD31fFCNjfIqE1u3E/edit?gid=0#gid=0)
 ## Đánh giá tổng quan các ứng dụng
 | <div align="center"> Ứng dụng | Điểm trung bình cho nhóm chức năng | Điểm trung bình cho nhóm trải người dùng (UX) | Đánh giá tổng quan |
 |:-------|:---------|:-------|:---------|
