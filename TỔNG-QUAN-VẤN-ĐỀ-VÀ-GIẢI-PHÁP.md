@@ -1,7 +1,7 @@
 ## 🧭 Vấn đề & Giải pháp
 
 ### 🔎 Why – Tại sao?
-Khảo sát cho thấy hơn **93% người tham gia** có nhu cầu đi du lịch **tự túc hoặc kết hợp giữa tự túc và theo tour**, trong đó **hơn 80%** là nhóm **18–30 tuổi** – những người yêu thích khám phá, muốn tự do lên kế hoạch chuyến đi nhưng lại gặp nhiều khó khăn khi thực hiện.  
+Khảo sát cho thấy hơn **93% người tham gia** có nhu cầu đi du lịch **tự túc hoặc kết hợp giữa tự túc và theo tour**, trong đó **hơn 80%** là nhóm **18–30 tuổi** - những người yêu thích khám phá, muốn tự do lên kế hoạch chuyến đi nhưng lại gặp nhiều khó khăn khi thực hiện.  
 
 Người dùng thường phải tìm kiếm thông tin từ nhiều nguồn khác nhau, dẫn đến:
 - ❌ **Review không đáng tin cậy** – dễ bị ảnh hưởng bởi quảng cáo hoặc thiếu khách quan.  
