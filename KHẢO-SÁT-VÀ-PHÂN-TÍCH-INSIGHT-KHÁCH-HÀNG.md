@@ -1,3 +1,32 @@
+# KHẢO SÁT
+Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/3
+## Mục đích:
+- Thống kê được tỉ lệ người dùng chọn đi du lịch tự túc so với chọn đi du lịch theo tour
+- Hiểu được nhu cầu của người dùng về việc lên kế hoạch du lịch khi đi du lịch tự túc
+- Biết được những khó khăn, hạn chế mà người dùng gặp phải khi lên kế hoạch du lịch tự túc
+## Mục tiêu:
+1. Về số lượng, nhóm mong muốn có thể đạt được 70 - 80 người có sở thích đi du lịch tự túc 
+2. Về chất lượng, mục tiêu của khảo sát là thu thập đầy đủ thông tin người dùng về nhân khẩu học, hành vi du lịch hiện tại và nhu cầu của người dùng để hiểu rõ nhu cầu khách hàng, khó khăn họ gặp phải khi đi du lịch tự túc, từ đó rút ra insight làm cơ sở thiết kế và phát triển ứng dụng du lịch tự túc. 
+    
+    Cụ thể:
+    
+    - Thu thập thông tin nhân khẩu học:
+        - Độ tuổi
+        - Giới tính
+        - Tần suất đi du lịch
+        - Số tiền sẵn sàng bỏ ra cho việc đi du lịch tự túc( budget)
+    - Thu thập hành vi du lịch hiện tại
+        - Các kênh người dùng đang sử dụng tìm kiếm thông tin du lịch (Chrome, Safari, Google Maps, Booking…)
+        - Người dùng hiện đang sử dụng công cụ nào để quản lý các hoạt động khi đi du lịch tự túc (Word, Excel,…)
+        - Mức độ sẵn sàng chi trả cho dịch vụ hỗ trợ lên lịch trình
+    - Kiểm tra nhu cầu đối với ứng dụng
+        - Những khó khăn người dùng gặp phải khi đi du lịch tự túc
+## Xây dựng bảng khảo sát
+Đường link dẫn đến khảo sát của nhóm: [tại đây](https://forms.gle/ZPg9XYnCUSdRU87y6)
+
+***
+
+# PHÂN TÍCH INSIGHT KHÁCH HÀNG
 Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/4
 ## Thời điểm kết thúc khảo sát
 - Khi khảo sát đạt được mục tiêu ban đầu đề ra (~ 70 - 80 người thực hiện khảo sát).
@@ -42,9 +71,3 @@ Kết quả khảo sát cho thấy hơn 93% người tham gia có nhu cầu đi 
 
 => Bốn nỗi đau lớn nhất của người dùng là:
 Review không đáng tin cậy → Khó lên lịch trình hợp lý → Quản lý chi phí bất tiện → Thông tin phân tán, rời rạc.
-
-### MVP
-Để giải quyết các vấn đề trên và bám sát insight cũng như khả năng chi trả của người dùng, nhóm tập trung phát triển 3 tính năng cốt lõi:
-* AI tạo lịch trình và gợi ý địa điểm du lịch – hỗ trợ người dùng tự động lên kế hoạch tối ưu, cá nhân hóa theo sở thích và thời gian.
-* Tích hợp hệ thống review đáng tin cậy – giúp người dùng dễ dàng đánh giá, so sánh và chọn điểm đến phù hợp.
-* Quản lý chi phí trong chuyến đi – theo dõi và cập nhật chi tiêu theo thời gian thực, giúp người dùng kiểm soát ngân sách hiệu quả.
