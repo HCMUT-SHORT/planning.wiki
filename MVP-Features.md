@@ -23,8 +23,8 @@
   * Đây là tính năng giúp tăng tính tiện lợi và cảm giác kiểm soát cho người dùng – họ không cần phải “làm lại từ đầu” mỗi khi có kế hoạch mới.
   * Là nền tảng cho các tính năng mở rộng sau này như chia sẻ tour, đánh giá, hoặc đề xuất lịch trình dựa trên lịch sử cũ.
 ## 1. IMPACT-EFFORT PRIORITIZATION
-| <div align="center"> Tính năng | Impact | Effor | Giải thích |
+| <div align="center"> Tính năng | Impact | Effort | Giải thích |
 |:---|:---|:---|:---|
-|Tạo tour | High | High | - Giải quyết trực tiếp pain point lớn nhất rút ra từ khảo sát: người dùng khó lên lịch trình, chọn địa điểm và ước tính chi phí hợp lý.<br> - Dù yêu cầu effort cao nhưng tác động đến trải nghiệm người dùng cực kỳ lớn - là yếu tố quyết định để người dùng cảm thấy “wow” khi sử dụng app → phải có để chứng minh giá trị sản phẩm
+|Tạo tour | High | High | - Giải quyết trực tiếp nỗi đau lớn nhất rút ra từ khảo sát: người dùng khó lên lịch trình, chọn địa điểm và ước tính chi phí hợp lý.<br> - Dù yêu cầu effort cao nhưng tác động đến trải nghiệm người dùng cực kỳ lớn - là yếu tố quyết định để người dùng cảm thấy “wow” khi sử dụng app → phải có để chứng minh giá trị sản phẩm
 | Đăng nhập | Low | Low | Dễ triển khai, cần thiết để duy trì người dùng và xây dựng hệ sinh thái dữ liệu cho các bản cập nhật sau → nên có trong bản MVP để hoàn thiện trải nghiệm cơ bản.
 | Xem lịch sử tạo tour | Medium | Low | - Giúp nâng cao trải nghiệm người dùng, tạo cảm giác tiện lợi, chủ động và dễ quay lại app                                                          <br> - Là tính năng nền tảng có thể giúp mở rộng thành chia sẻ tour hoặc chỉnh sửa. 
