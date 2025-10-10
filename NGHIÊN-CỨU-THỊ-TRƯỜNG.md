@@ -46,9 +46,9 @@ Xem chi tiết đánh giá các ứng dụng: [tại đây](https://github.com/H
 | <div align="center"> Ứng dụng | Điểm trung bình cho nhóm chức năng | Điểm trung bình cho nhóm trải người dùng (UX) | Đánh giá tổng quan |
 |:-------|:---------|:-------|:---------|
 | Tripit | 3.4 | 4.4 | Ứng dụng có rất nhiều mục để người dùng có thể quản lí toàn bộ thông tin cho cả chuyến đi tuy nhiên các mục này đa phần người dùng phải nhập thủ công. Ưu điểm nổi bật của ứng dụng là thông tin về các địa điểm tham quan rất chi tiết (có số điện thoại, bệnh viện hay cây xăng gần đó, v.v) |
-| Funliday | 3.2 | 4.0 | Khác với bốn ứng dụng còn lại, ứng dụng này có thể đo khoảng cách giữa các địa điểm tham quan, tuy nhiên các nút chức năng  |
-| Wanderlog | 3.4 | 4.4 | 5 |
-| Tripadvisor | 3.4 | 3.4 | 5 |
-| TripGuide | 3.0 | 4.2 | 5 |
+| Funliday | 3.2 | 4.0 | Khác với bốn ứng dụng còn lại, ứng dụng này có thể đo khoảng cách giữa các địa điểm tham quan, tuy nhiên các nút chức năng nằm rải rác, ẩn trong nhiều màn hình nên quá trình tạo tour mất nhiều thời gian  |
+| Wanderlog | 3.4 | 4.4 | Ứng dụng đáp ứng đủ các bước cần thiết cho việc lên kế hoạch du lịch tuy nhiên còn nhiều bước phải làm thủ công, các nút chức năng cần thiết thì cần phải qua 2-3 bước |
+| Tripadvisor | 3.4 | 3.4 | Ứng dụng có sử dụng AI để tạo kế hoạch du lịch theo từng ngày dựa trên địa điểm đến mà người dùng nhập. Ứng dụng cung cấp thông tin chi tiết cho một địa điểm du lịch từ thời gian hoạt động, điều nên làm ở địa điểm đến và người dùng có thể mua vé trực tiếp trên ứng dụng. Tuy nhiên, nguồn review của ứng dụng không đáng tin cậy, được nhiều người dùnng trên App Store đánh giá tệ về phần review.|
+| TripGuide | 3.0 | 4.2 | Ứng dụng chỉ đáp ứng việc lên kế hoạch du lịch đơn giản: gợi ý các địa điểm tham quan theo các lựa chọn của người dùng (ví dụ: người dùng chọn đi một mình, du lịch nghỉ dưỡng thì ứng dụng sẽ đề xuất các địa điểm phù hợp)|
 
-**Kết luận:** Từ những nghiên cứu trên, nhóm chúng em nhận thấy rằng giải pháp cần tập trung vào việc hỗ trợ người dùng lên kế hoạch du lịch một cách đơn giản và thuận tiện, giảm tối đa các thao tác thủ công, đồng thời đưa ra các gợi ý địa điểm phù hợp với sở thích cá nhân. Bên cạnh đó, ứng dụng cần hỗ trợ quản lý chi phí chuyến đi tự động và phù hợp với thói quen, nhu cầu du lịch của người dùng tại Việt Nam.
+**Kết luận:** Các ứng dụng trên đều đáp ứng các bước cơ bản cho việc lên kế hoạch du lịch tự túc, tuy nhiên vẫn chưa có các chức năng quản lý chi phí hợp lí, thông tin cần thiết cho du lịch vẫn còn rời rạc, còn nhiều bước phải thao tác thủ công. Từ những nghiên cứu trên, nhóm chúng em nhận thấy rằng giải pháp cần tập trung vào việc hỗ trợ người dùng lên kế hoạch du lịch một cách đơn giản và thuận tiện, giảm tối đa các thao tác thủ công,  đồng thời đưa ra các gợi ý địa điểm phù hợp với sở thích cá nhân. Bên cạnh đó, ứng dụng cần hỗ trợ quản lý chi phí chuyến đi tự động và phù hợp với thói quen, nhu cầu du lịch của người dùng tại Việt Nam.
