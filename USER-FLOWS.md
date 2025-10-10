@@ -1,3 +1,4 @@
+Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/14
 ## 1. Tạo tour
 
 ***
