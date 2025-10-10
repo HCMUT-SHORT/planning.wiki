@@ -24,3 +24,6 @@ Mục tiêu của chúng tôi là giúp bạn có thể hoàn thành kế hoạc
 - Giai đoạn 1: Phát triển các tính năng MVP 
 - Giai đoạn 2: Phát triển tính năng chia sẻ tour, cải tiến tính năng tạo tour (xem các địa điểm tham quan trên google map, tích hợp các trang web mua vé các phương tiện giao thông,...)
 - Giai đoạn 3: Cải tiến để cá nhân hoá sâu hơn trải nghiệm người dùng 
+
+### Tiến độ dự án: 
+Về tiến độ của dự án **AI Travel**, bạn có thể theo dõi thông qua đường link: [tại đây](https://github.com/orgs/HCMUT-SHORT/projects/2)
