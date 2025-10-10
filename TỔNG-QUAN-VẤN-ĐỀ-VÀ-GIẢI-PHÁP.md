@@ -42,5 +42,4 @@ Cần một **nền tảng du lịch thông minh – nhanh – đơn giản**, g
 - 🚗 **Trong chuyến đi:** Theo dõi lịch trình, chi phí, và điều chỉnh kế hoạch linh hoạt.  
 - 📸 **Sau chuyến đi:** Lưu trữ, chia sẻ hành trình và đánh giá điểm đến.  
 
----
 
