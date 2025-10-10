@@ -24,3 +24,14 @@
 2. Nếu người dùng chọn **xem lịch sử**, hệ thống chuyển đến **trang Lịch sử tour**, nơi hiển thị danh sách toàn bộ các tour đã tạo. Khi người dùng chọn một tour bất kỳ, hệ thống sẽ dẫn đến **trang Tóm tắt chuyến đi**, hiển thị thông tin về **địa điểm tham quan**, **phương tiện di chuyển**, và **khách sạn lưu trú**.
 3. Nếu người dùng chọn **một tour trực tiếp tại trang chủ**, hệ thống cũng sẽ chuyển đến **trang Tóm tắt chuyến đi** tương tự, với đầy đủ thông tin chi tiết về tour đó.
 4. Tại **trang tóm tắt chuyến đi**, người dùng có thể điều chỉnh tour (nếu người dùng mong muốn).
+
+
+***
+## 3. Đăng nhập
+
+***
+
+**Luồng người dùng:**
+1. Tại **trang đăng nhập**, người dùng lựa chọn **đăng nhập bằng Google**.
+* Nếu **đăng nhập không thành công**, hệ thống hiển thị thông báo lỗi và yêu cầu người dùng **thực hiện lại đăng nhập**.
+* Nếu **đăng nhập thành công**, người dùng sẽ được **chuyển đến trang chủ**.
