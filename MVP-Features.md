@@ -23,7 +23,7 @@ Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/13
 * Đánh giá:
   * Đây là tính năng giúp tăng tính tiện lợi và cảm giác kiểm soát cho người dùng – họ không cần phải “làm lại từ đầu” mỗi khi có kế hoạch mới.
   * Là nền tảng cho các tính năng mở rộng sau này như chia sẻ tour, đánh giá, hoặc đề xuất lịch trình dựa trên lịch sử cũ.
-## 1. IMPACT-EFFORT PRIORITIZATION
+## 2. IMPACT-EFFORT PRIORITIZATION
 | <div align="center"> Tính năng | Impact | Effort | Giải thích |
 |:---|:---|:---|:---|
 |Tạo tour | High | High | - Giải quyết trực tiếp nỗi đau lớn nhất rút ra từ khảo sát: người dùng khó lên lịch trình, chọn địa điểm và ước tính chi phí hợp lý.<br> - Dù yêu cầu effort cao nhưng tác động đến trải nghiệm người dùng cực kỳ lớn - là yếu tố quyết định để người dùng cảm thấy “wow” khi sử dụng app → phải có để chứng minh giá trị sản phẩm
