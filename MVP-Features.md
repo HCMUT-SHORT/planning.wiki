@@ -16,6 +16,7 @@
   * Đây là tính năng cần thiết cho các chức năng liên quan đến dữ liệu người dùng lâu dài (xem lại lịch sử,...).
     
 ### 1.3 Xem lịch sử tạo tour
+* Mô tả:
   * Cho phép người dùng truy cập lại các tour đã tạo trước đây,bao gồm lịch trình, chi phí, và các ghi chú. 
   * Cho phép người dùng chỉnh sửa hoặc tái sử dụng cho những chuyến đi tương tự trong tương lai.
 * Đánh giá:
