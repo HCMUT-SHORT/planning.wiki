@@ -6,6 +6,6 @@
 
 📈 [Business Canvas Model](https://github.com/HCMUT-SHORT/master/wiki/BUSINESS-CANVAS-MODEL)
 
-🔑 [MVP Features]()
+🔑 [MVP Features](https://github.com/HCMUT-SHORT/master/wiki/MVP-Features)
 
 📍 [User Flows]()
