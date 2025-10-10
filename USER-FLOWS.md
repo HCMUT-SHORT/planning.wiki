@@ -11,3 +11,8 @@
 4. Tiếp theo, hệ thống hiển thị **trang đề xuất khách sạn**, kèm theo chi phí lưu trú, và người dùng có thể **chỉnh sửa lựa chọn khách sạn** nếu muốn.
 5. Sau đó, người dùng được chuyển đến **trang đề xuất phương tiện di chuyển**, nơi có thể **tùy chỉnh loại phương tiện** và chi phí tương ứng.
 6. Cuối cùng, tại **trang tổng quan chuyến đi**, người dùng có thể xem lại toàn bộ lịch trình và lưu tour vừa tạo.
+
+
+***
+## 2. Xem lịch sử
+
