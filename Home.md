@@ -18,3 +18,8 @@ Mục tiêu của chúng tôi là giúp bạn có thể hoàn thành kế hoạc
 - [Business Canvas Model](https://github.com/HCMUT-SHORT/master/wiki/BUSINESS-CANVAS-MODEL)
 - [MVP Features](https://github.com/HCMUT-SHORT/master/wiki/MVP-Features)
 - [User Flows](https://github.com/HCMUT-SHORT/master/wiki/USER-FLOWS)
+
+### Roadmap: Chúng tôi dự định sẽ phát triển và duy trì ứng dụng này trong 3 giai đoạn chính:
+- Giai đoạn 1: Phát triển các tính năng MVP 
+- Giai đoạn 2: Phát triển tính năng chia sẻ tour, cải tiến tính năng tạo tour (xem các địa điểm tham quan trên google map, tích hợp các trang web mua vé các phương tiện giao thông,...)
+- Giai đoạn 3: Cải tiến để cá nhân hoá sâu hơn trải nghiệm người dùng 
