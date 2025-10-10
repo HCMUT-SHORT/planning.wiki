@@ -17,4 +17,4 @@ Mục tiêu của chúng tôi là giúp bạn có thể hoàn thành kế hoạc
 - [Nghiên cứu thị trường](https://github.com/HCMUT-SHORT/master/wiki/NGHI%C3%8AN-C%E1%BB%A8U-TH%E1%BB%8A-TR%C6%AF%E1%BB%9CNG)
 - [Business Canvas Model](https://github.com/HCMUT-SHORT/master/wiki/BUSINESS-CANVAS-MODEL)
 - [MVP Features](https://github.com/HCMUT-SHORT/master/wiki/MVP-Features)
-- [User Flows]()
+- [User Flows](https://github.com/HCMUT-SHORT/master/wiki/USER-FLOWS)
