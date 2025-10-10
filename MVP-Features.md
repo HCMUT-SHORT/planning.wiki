@@ -1,3 +1,4 @@
+Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/13
 ## 1. MINIMUM VIABLE PRODUCT (MVP) FEATURES
 Để tập trung đúng insight và phù hợp với willingness-to-pay từ khảo sát, nhóm đã xác định phiên bản MVP của ứng dụng gồm 3 tính năng chính:
 
