@@ -8,4 +8,4 @@
 
 🔑 [MVP Features](https://github.com/HCMUT-SHORT/master/wiki/MVP-Features)
 
-📍 [User Flows]()
+📍 [User Flows](https://github.com/HCMUT-SHORT/master/wiki/USER-FLOWS)
