@@ -41,7 +41,7 @@ Danh sách các ứng dụng nhóm đã trải nghiệm:
 - Tripadvisor
 - TripGuide
 
-Xem chi tiết đánh giá các ứng dụng: [tại đây](https://github.com/HCMUT-SHORT/master/wiki/NGHI%C3%8AN-C%E1%BB%A8U-TH%E1%BB%8A-TR%C6%AF%E1%BB%9CNG)
+Xem chi tiết đánh giá các ứng dụng: [tại đây](https://docs.google.com/spreadsheets/d/1axp8W_q92010T7glxN5SoH-4dmcD31fFCNjfIqE1u3E/edit?gid=2017049142#gid=2017049142)
 ## Đánh giá tổng quan các ứng dụng
 | <div align="center"> Ứng dụng | Điểm trung bình cho nhóm chức năng | Điểm trung bình cho nhóm trải người dùng (UX) | Đánh giá tổng quan |
 |:-------|:---------|:-------|:---------|
