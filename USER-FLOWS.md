@@ -2,6 +2,8 @@
 
 ***
 
+<img width="845" height="513" alt="Screenshot 2025-10-10 at 19 31 59" src="https://github.com/user-attachments/assets/28ea5b5b-431c-4160-a8ec-e5bee8216452" />
+
 **Luồng người dùng:**
 1. Người dùng truy cập **trang tạo tour**, nhập thông tin bao gồm **địa điểm khởi hành, kinh phí dự kiến, ngày đi, và ngày về**.
 2. Hệ thống xử lý yêu cầu tạo tour.
@@ -18,6 +20,7 @@
 ## 2. Xem lịch sử
 
 ***
+<img width="830" height="418" alt="Screenshot 2025-10-10 at 19 29 24" src="https://github.com/user-attachments/assets/7649a6cb-dea4-4b57-9f67-3e0ee1cb8122" />
 
 **Luồng người dùng:**
 1. Khi truy cập **trang chủ**, hệ thống hiển thị ba tour gần nhất đã được tạo cùng với nút xem toàn bộ lịch sử tour. Người dùng có thể lựa chọn **xem chi tiết một tour được hiển thị** hoặc **truy cập trang lịch sử để xem tất cả các tour trước đó**.
@@ -30,6 +33,7 @@
 ## 3. Đăng nhập
 
 ***
+<img width="830" height="451" alt="Screenshot 2025-10-10 at 19 30 49" src="https://github.com/user-attachments/assets/461fbe52-b6a2-44ca-89e5-245ddd4d82a7" />
 
 **Luồng người dùng:**
 1. Tại **trang đăng nhập**, người dùng lựa chọn **đăng nhập bằng Google**.
