@@ -14,5 +14,12 @@
 
 
 ***
+
 ## 2. Xem lịch sử
 
+***
+
+**Luồng người dùng: **
+1. Khi truy cập **trang chủ**, hệ thống hiển thị ba tour gần nhất đã được tạo cùng với nút xem toàn bộ lịch sử tour. Người dùng có thể lựa chọn **xem chi tiết một tour được hiển thị** hoặc **truy cập trang lịch sử để xem tất cả các tour trước đó**.
+2. Nếu người dùng chọn **xem lịch sử**, hệ thống chuyển đến **trang Lịch sử tour**, nơi hiển thị danh sách toàn bộ các tour đã tạo. Khi người dùng chọn một tour bất kỳ, hệ thống sẽ dẫn đến **trang Tóm tắt chuyến đi**, hiển thị thông tin về địa điểm tham quan, phương tiện di chuyển, và khách sạn lưu trú.
+3. Nếu người dùng chọn **một tour trực tiếp tại trang chủ**, hệ thống cũng sẽ chuyển đến trang Tóm tắt chuyến đi tương tự, với đầy đủ thông tin chi tiết về tour đó.
