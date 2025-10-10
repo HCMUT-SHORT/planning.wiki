@@ -1,9 +1,10 @@
-🏠 [Giới thiệu]()
-👥 [Khảo sát và phân tích insight người dùng]()
+🏠 [Giới thiệu](https://github.com/HCMUT-SHORT/master/wiki)
 
-🔎 [Nghiên cứu thị trường]()
+👥 [Khảo sát và phân tích insight người dùng](https://github.com/HCMUT-SHORT/master/wiki/PH%C3%82N-T%C3%8DCH-INSIGHT-KH%C3%81CH-H%C3%80NG-T%E1%BB%AA-K%E1%BA%BET-QU%E1%BA%A2-KH%E1%BA%A2O-S%C3%81T)
 
-📈 [Business Canvas Model]()
+🔎 [Nghiên cứu thị trường](https://github.com/HCMUT-SHORT/master/wiki/NGHI%C3%8AN-C%E1%BB%A8U-TH%E1%BB%8A-TR%C6%AF%E1%BB%9CNG)
+
+📈 [Business Canvas Model](https://github.com/HCMUT-SHORT/master/wiki/BUSINESS-CANVAS-MODEL)
 
 🔑 [MVP Features]()
 
