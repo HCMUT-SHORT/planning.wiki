@@ -23,6 +23,14 @@ Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/13
 * Đánh giá:
   * Đây là tính năng giúp tăng tính tiện lợi và cảm giác kiểm soát cho người dùng – họ không cần phải “làm lại từ đầu” mỗi khi có kế hoạch mới.
   * Là nền tảng cho các tính năng mở rộng sau này như chia sẻ tour, đánh giá, hoặc đề xuất lịch trình dựa trên lịch sử cũ.
+
+### 1.4 Chia sẻ tour
+* Mô tả:
+  * Cho phép người dùng chia sẻ lịch trình gồm các địa điểm đã chọn cho người khác qua mã (người được chia sẻ cần có ứng dụng)
+  * Hỗ trợ quyền chỉnh sửa chung, giúp người được chia sẻ có thể cùng cập nhật và hoàn thiện tour.
+* Đánh giá:
+  * Đây là tính năng giúp tăng tính tiện lợi và cảm giác kiểm soát cho người dùng – họ không cần phải “làm lại từ đầu” mỗi khi có kế hoạch mới.
+  * Là nền tảng cho các tính năng mở rộng sau này như chia sẻ tour, đánh giá, hoặc đề xuất lịch trình dựa trên lịch sử cũ.
 ## 2. IMPACT-EFFORT PRIORITIZATION
 | <div align="center"> Tính năng | Impact | Effort | Giải thích |
 |:---|:---|:---|:---|
