@@ -20,7 +20,7 @@ Cần một **nền tảng du lịch thông minh – nhanh – đơn giản**, g
 ---
 
 ### 💡 How – Giải pháp
-Ứng dụng du lịch thông minh **(tên ứng dụng của bạn)** được phát triển để **giải quyết toàn diện các vấn đề trên**, mang đến trải nghiệm du lịch thuận tiện và đáng tin cậy hơn:  
+Ứng dụng du lịch thông minh **AI TRAVEL** được phát triển để **giải quyết toàn diện các vấn đề trên**, mang đến trải nghiệm du lịch thuận tiện và đáng tin cậy hơn:  
 
 - 🤖 **AI tạo lịch trình tự động** – Gợi ý hành trình tối ưu dựa trên thời gian, vị trí và sở thích cá nhân.  
 - 🌍 **Tổng hợp review đáng tin cậy** – Lọc và tổng hợp đánh giá từ nhiều nguồn, giảm ảnh hưởng của quảng cáo.  
