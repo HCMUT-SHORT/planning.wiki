@@ -23,11 +23,11 @@ Cần một **nền tảng du lịch thông minh – nhanh – đơn giản**, g
 Ứng dụng du lịch thông minh **AI TRAVEL** được phát triển để **giải quyết toàn diện các vấn đề trên**, mang đến trải nghiệm du lịch thuận tiện và đáng tin cậy hơn:  
 
 - 🤖 **AI tạo lịch trình tự động** – Gợi ý hành trình tối ưu dựa trên thời gian, vị trí và sở thích cá nhân.  
-- 🌍 **Tổng hợp review đáng tin cậy** – Lọc và tổng hợp đánh giá từ nhiều nguồn, giảm ảnh hưởng của quảng cáo.  
+- 🌍 **Tổng hợp review đáng tin cậy** – Lọc và tổng hợp đánh giá từ nguồn uy tín, giảm ảnh hưởng của quảng cáo.  
 - 💰 **Công cụ quản lý chi phí thông minh** – Theo dõi, thống kê và chia nhỏ chi phí theo ngày hoặc hoạt động.  
 - 🗺️ **Kho thông tin du lịch tập trung** – Cung cấp dữ liệu về điểm đến, khách sạn, phương tiện, ẩm thực,...  
-- 📱 **Giao diện tối giản – thao tác nhanh** – Phù hợp với người dùng trẻ năng động, dễ sử dụng trên mọi thiết bị.  
-
+- 📱 **Giao diện tối giản – thao tác nhanh** –  Phù hợp với đa dạng người dùng.
+- 🤝 **Chia sẻ tour dễ dàng** – Cho phép chia sẻ lịch trình với bạn bè, người thân để cùng nhau lên kế hoạch và tạo nên một chuyến du lịch trọn vẹn hơn.
 ---
 
 ### 👥 Who – Đối tượng
