@@ -42,11 +42,11 @@ Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/14
 * Nếu **đăng nhập thành công**, người dùng sẽ được **chuyển đến trang chủ**.
 
 ***
-## 3. Chia sẻ tour
+## 4. Chia sẻ tour
 
 ***
 
-<img width="622" height="374" alt="user flow drawio (1)" src="https://github.com/user-attachments/assets/aedd23ad-94d3-47f3-9156-9e6c9bfc5f23" />
+<img width="621" height="374" alt="user flow drawio (2)" src="https://github.com/user-attachments/assets/a6be96c8-3e3c-4fcf-aa2c-93268b9149d8" />
 
 **Luồng người dùng:**
 1. Tại **trang Tour của tôi**, người dùng chọn icon "Chia sẻ tour" có trên mỗi tour đã tạo.
