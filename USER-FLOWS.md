@@ -45,8 +45,8 @@ Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/14
 ## 3. Chia sẻ tour
 
 ***
-<img width="602" height="354" alt="user flow drawio" src="https://github.com/user-attachments/assets/9ae266c3-0b53-4c42-8886-996f8f3e925c" />
 
+<img width="622" height="374" alt="user flow drawio (1)" src="https://github.com/user-attachments/assets/aedd23ad-94d3-47f3-9156-9e6c9bfc5f23" />
 
 **Luồng người dùng:**
 1. Tại **trang đăng nhập**, người dùng lựa chọn **đăng nhập bằng Google**.
