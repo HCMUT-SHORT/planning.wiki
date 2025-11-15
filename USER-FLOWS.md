@@ -49,6 +49,6 @@ Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/14
 <img width="622" height="374" alt="user flow drawio (1)" src="https://github.com/user-attachments/assets/aedd23ad-94d3-47f3-9156-9e6c9bfc5f23" />
 
 **Luồng người dùng:**
-1. Tại **trang đăng nhập**, người dùng lựa chọn **đăng nhập bằng Google**.
-* Nếu **đăng nhập không thành công**, hệ thống hiển thị thông báo lỗi và yêu cầu người dùng **thực hiện lại đăng nhập**.
-* Nếu **đăng nhập thành công**, người dùng sẽ được **chuyển đến trang chủ**.
+1. Tại **trang Tour của tôi**, người dùng chọn icon "Chia sẻ tour" có trên mỗi tour đã tạo.
+2. Hệ thống hiển thị một mã chia sẻ tour, người dùng sao chép và dán mã vào thanh "Nhập mã tour được chia sẻ" ở ứng dụng trong một thiết bị khác.
+3. Hệ thống hiển thị tour được chia sẻ, người dùng có thể điều chỉnh (nếu muốn).
