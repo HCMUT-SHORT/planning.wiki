@@ -40,3 +40,14 @@ Liên quan đến task: https://github.com/HCMUT-SHORT/master/issues/14
 1. Tại **trang đăng nhập**, người dùng lựa chọn **đăng nhập bằng Google**.
 * Nếu **đăng nhập không thành công**, hệ thống hiển thị thông báo lỗi và yêu cầu người dùng **thực hiện lại đăng nhập**.
 * Nếu **đăng nhập thành công**, người dùng sẽ được **chuyển đến trang chủ**.
+
+***
+## 3. Chia sẻ tour
+
+***
+<img width="830" height="451" alt="Screenshot 2025-10-10 at 19 30 49" src="https://github.com/user-attachments/assets/461fbe52-b6a2-44ca-89e5-245ddd4d82a7" />
+
+**Luồng người dùng:**
+1. Tại **trang đăng nhập**, người dùng lựa chọn **đăng nhập bằng Google**.
+* Nếu **đăng nhập không thành công**, hệ thống hiển thị thông báo lỗi và yêu cầu người dùng **thực hiện lại đăng nhập**.
+* Nếu **đăng nhập thành công**, người dùng sẽ được **chuyển đến trang chủ**.
